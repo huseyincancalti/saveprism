@@ -130,7 +130,7 @@ of your SavePrism program:
 {
   "mcpServers": {
     "saveprism": {
-      "command": "C:\\Program Files\\SavePrism\\saveprism-desktop.exe",
+      "command": "C:\\Users\\<you>\\AppData\\Local\\SavePrism\\saveprism-desktop.exe",
       "args": ["mcp"]
     }
   }
@@ -139,7 +139,7 @@ of your SavePrism program:
 
 - **Claude Desktop:** Settings → Developer → Edit Config, paste the entry into `mcpServers` of
   `claude_desktop_config.json`, restart Claude Desktop.
-- **Claude Code:** `claude mcp add saveprism -- "C:\Program Files\SavePrism\saveprism-desktop.exe" mcp`
+- **Claude Code:** `claude mcp add saveprism -- "C:\Users\<you>\AppData\Local\SavePrism\saveprism-desktop.exe" mcp`
 - **Cursor:** Customize → MCP, or `%USERPROFILE%\.cursor\mcp.json`.
 - **VS Code:** `.vscode/mcp.json` under `servers` with `"type": "stdio"` (Copy setup gives you this shape).
 
