@@ -7,7 +7,7 @@ It is free and MIT-licensed, with no account. Saves are edited on your PC and ne
 The builds are not code-signed. On Windows choose **More info → Run anyway**; on macOS open **System Settings → Privacy & Security** and press **Open Anyway**.
 
 **Which systems does it run on?**
-Windows 10 and 11, macOS (Intel and Apple silicon) and Linux (AppImage or `.deb`). Windows is tested by hand; the macOS and Linux builds are not yet tried on real machines.
+Windows 10 and 11, macOS (Intel and Apple silicon) and Linux (AppImage or `.deb`). It is tested by hand on Windows 11; Windows 10 should work but has not been tested, and the macOS and Linux builds are not yet tried on real machines.
 
 **Why did my save open as read-only?**
 SavePrism first writes the save back and compares every byte. If the result differs, it shows the file with a warning and does not let you edit it.

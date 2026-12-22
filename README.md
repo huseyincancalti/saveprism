@@ -55,7 +55,7 @@ Pick the file for your system from **[Releases](https://github.com/huseyincancal
 | macOS (Intel and Apple silicon) | [SavePrism_0.9.1_universal.dmg](https://github.com/huseyincancalti/saveprism/releases/download/v0.9.1/SavePrism_0.9.1_universal.dmg) |
 | Linux | [SavePrism_0.9.1_amd64.AppImage](https://github.com/huseyincancalti/saveprism/releases/download/v0.9.1/SavePrism_0.9.1_amd64.AppImage) or [SavePrism_0.9.1_amd64.deb](https://github.com/huseyincancalti/saveprism/releases/download/v0.9.1/SavePrism_0.9.1_amd64.deb) |
 
-Windows is tested by hand. The Linux and macOS builds are new and not yet tried on real machines; if something is off,
+Windows is tested by hand on Windows 11; Windows 10 should work but has not been tested. The Linux and macOS builds are new and not yet tried on real machines; if something is off,
 please [open an issue](https://github.com/huseyincancalti/saveprism/issues/new/choose).
 
 - **Windows:** the installer is not code-signed yet, so SmartScreen may say "Windows protected your PC": choose
