@@ -30,7 +30,7 @@ what is copied, with the real path of your SavePrism program filled in:
 {
   "mcpServers": {
     "saveprism": {
-      "command": "C:\\Program Files\\SavePrism\\saveprism-desktop.exe",
+      "command": "C:\\Users\\<you>\\AppData\\Local\\SavePrism\\saveprism-desktop.exe",
       "args": ["mcp"]
     }
   }
@@ -39,7 +39,7 @@ what is copied, with the real path of your SavePrism program filled in:
 
 - **Claude Desktop:** Settings → Developer → Edit Config. Paste the `saveprism` entry into `mcpServers` of
   `claude_desktop_config.json` and restart Claude Desktop.
-- **Claude Code:** `claude mcp add saveprism -- "C:\Program Files\SavePrism\saveprism-desktop.exe" mcp` (use the path
+- **Claude Code:** `claude mcp add saveprism -- "C:\Users\<you>\AppData\Local\SavePrism\saveprism-desktop.exe" mcp` (use the path
   from **Copy setup**), then restart Claude Code.
 - **Cursor:** Customize → MCP, or paste the entry into `%USERPROFILE%\.cursor\mcp.json`.
 - **VS Code:** add it to `.vscode/mcp.json` under `servers` (VS Code calls the key `servers`, not `mcpServers`, and wants
