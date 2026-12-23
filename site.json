@@ -1,0 +1,120 @@
+{
+  "name": "SavePrism",
+  "platforms": [
+    "Windows",
+    "macOS",
+    "Linux"
+  ],
+  "tr": {
+    "tagline": "Unity, Unreal Engine, RPG Maker, Ren’Py, Godot ve 60’tan fazla başka biçimdeki oyun kayıtlarını hesap açmadan, dosya yüklemeden kendi bilgisayarında düzenler.",
+    "description": "SavePrism; Unity, Unreal Engine, RPG Maker, Ren’Py, Godot ve 60’tan fazla başka biçimdeki kayıtları açar, altın, eşya, istatistik ve hikâye değişkenlerini değiştirmene izin verir ve dosyayı özgün biçiminde geri yazar. Düzenlemeden önce kaydı yeniden kodlayıp her baytın aynı çıktığını doğrular; tam anlamadığı bir dosyaya yazmaz. Her kayıttan önce yedek alır. Bir MCP sunucusu olduğu için Claude, Cursor ya da VS Code gibi yapay zekâ uygulamaları da aynı denetimlerle bir kaydı açıp düzenleyebilir.",
+    "kind": "Masaüstü programı",
+    "what": "Oyun kaydı düzenleyici",
+    "features": [
+      [
+        "Bölümler, bayt dökümü değil",
+        "RPG Maker’da altın, karakterler, eşyalar, silahlar, zırhlar, değişkenler ve anahtarlar oyunun kendi veri klasöründeki adlarla gelir. Twine hikâye değişkenleri, Unreal ve Palworld özellikleri, Satisfactory envanterleri eşya adlarıyla, The Witcher 3 Gwent koleksiyonu ve desteleri de ayrı bölümlerdir."
+      ],
+      [
+        "Dosyaya uyan düzenleme",
+        "Sayılar boyutunu ve aralığını korur, doğru ya da yanlış değerleri bir seçimdir, metin dosyanın kodlamasında kalır. Biçimin taşıyamadığı bir düzenleme dosyaya ulaşmadan reddedilir."
+      ],
+      [
+        "Tasarımı gereği güvenli",
+        "Kayıt önce yeniden kodlanır ve baytların aynı çıktığı denetlenir; geçmezse uyarıyla salt okunur açılır. Kayıtlar veri olarak okunur, hiç çalıştırılmaz. Yedekler kaydın yanında değil SavePrism’in kendi klasöründe durur: kayıt başına 1 ile 50 arası, 30 güne kadar. Yazma geçici dosya üzerinden tek adımda olur, ardından değişen her değer geri okunup denetlenir. Sen açtıktan sonra diskte değişen bir dosyanın üzerine hiçbir zaman yazılmaz."
+      ],
+      [
+        "Bul, karşılaştır, kilidi aç",
+        "Başlangıç ekranındaki “Where is my save?” oyuna ya da motora göre olağan kayıt klasörlerini listeler. İki kaydı karşılaştırır, yalnız birinde olanı ve farklı olanı gösterir. Easy Save 3 parolaları ve Terraria oyuncu anahtarı oyunun kendi dosyalarında bulunur; gzip, zstd, xz, LZ4, Brotli, zip ve tar gibi paketler dosya uzantısına bakılmadan içerikten tanınır. Kayıt kodları (SugarCube, Base64, onaltılık) yapıştırılıp düzenlenir."
+      ],
+      [
+        "Kullandığın yapay zekâ uygulamasıyla çalışır",
+        "SavePrism hiçbir yapay zekâ modelini çağırmaz ve API anahtarı yoktur. Listelerdeki Ask AI değerleri sınırlarıyla kopyalar; sohbete yapıştırıp sorar, değişiklikleri SavePrism’de yaparsın. MCP sunucusu olarak Claude Desktop, Claude Code, Cursor ya da VS Code kaydı aynı gidiş-dönüş denetimi ve yedeklerle düzenler; kaydetmeden önce sana sorar."
+      ],
+      [
+        "Sana göre",
+        "Açık, koyu ya da Windows ayarı; altı hazır uygulama rengi, Windows vurgu rengin, tek renk ya da istediğin bir renk; yüzde 80 ile 140 arası yazı boyutu. Bir desen ya da buzlu cam arkasında kendi fotoğrafın. Değiştirilebilir klavye kısayolları; İngilizce, Türkçe, İspanyolca, Rusça, Japonca ve Basitleştirilmiş Çince. Tema dosyalarını dışa aktarıp paylaşabilir, başkasınınkini içe aktarabilirsin."
+      ]
+    ],
+    "requirements": [
+      [
+        "İşletim sistemi",
+        "Windows 11’de elle denendi. Windows 10’da çalışması beklenir ama denenmedi. macOS (Intel ve Apple silicon) ve Linux derlemeleri yeni, henüz gerçek makinelerde denenmedi"
+      ],
+      [
+        "WebView2",
+        "Microsoft Edge WebView2 gerekir; Windows 10 ve 11’de zaten vardır, eksikse yükleyici indirir"
+      ],
+      [
+        "Yönetici hakkı",
+        "Gerekmez; yükleyici yalnız Windows kullanıcın için kurar"
+      ],
+      [
+        "Hesap ve ağ",
+        "Hesap yok, dosya yüklemesi yok; kayıt verisi hiçbir yere gönderilmez. Tek ağ isteği GitHub sürümlerinde yeni sürüm denetimidir; Ayarlar’dan kapatılabilir"
+      ]
+    ],
+    "install": [
+      "Sürümler sayfasından sistemine uygun dosyayı indir: Windows için **x64-setup.exe**, macOS için **.dmg**, Linux için **.AppImage** ya da **.deb**.",
+      "Windows’ta yükleyici henüz imzalı olmadığından SmartScreen uyarı verebilir: **More info**, ardından **Run anyway**. macOS’ta Apple notarize etmediği için ilk açılışta **System Settings**, **Privacy & Security** içinden **Open Anyway**’i seç ya da bir kez **xattr -cr /Applications/SavePrism.app** çalıştır. Linux’ta AppImage’i **chmod +x** ile çalıştırılabilir yapıp aç, ya da .deb’i kur.",
+      "Bir kaydı pencereye bırak ya da **Open file**’a bas. Kaydın yerini bilmiyorsan başlangıç ekranındaki **Where is my save?** oyuna ve motora göre olağan klasörleri listeler.",
+      "Değerleri değiştir; her değişiklik “eski → yeni” görünür, **Ctrl+Z** geri alır. **Save as…** yeni bir dosya yazar, özgün dosya olduğu gibi kalır; **Overwrite current file** önce yedek alır, sonra dosyayı tek adımda değiştirir."
+    ]
+  },
+  "en": {
+    "tagline": "Edits save files from Unity, Unreal Engine, RPG Maker, Ren’Py, Godot and more than 60 other formats on your own computer, with no account and no uploads.",
+    "description": "SavePrism opens saves from Unity, Unreal Engine, RPG Maker, Ren’Py, Godot and more than 60 other formats, lets you change gold, items, stats and story variables, and writes the file back in its original format. Before editing, it re-encodes the save and checks that every byte comes out the same; it does not write to a file it does not fully understand. It makes a backup before every save. Because it is an MCP server, AI apps such as Claude, Cursor or VS Code can also open and edit a save with the same checks.",
+    "kind": "Desktop program",
+    "what": "Game save editor",
+    "features": [
+      [
+        "Sections, not a byte dump",
+        "In RPG Maker, gold, characters, items, weapons, armor, variables and switches appear under the names from the game’s own data folder. Twine story variables, Unreal and Palworld properties, Satisfactory inventories with item names, and The Witcher 3 Gwent collection and decks are separate sections too."
+      ],
+      [
+        "Edits that fit the file",
+        "Numbers keep their size and range, true or false values are a choice, and text stays in the file’s encoding. An edit the format cannot carry is rejected before it reaches the file."
+      ],
+      [
+        "Safe by design",
+        "The save is first re-encoded and checked for identical bytes; if that fails, it opens read-only with a warning. Saves are read as data and never executed. Backups live in SavePrism’s own folder, not next to the save: 1 to 50 per save, up to 30 days. Writing goes through a temporary file in one step, after which every changed value is read back and checked. A file that changed on disk after you opened it is never overwritten."
+      ],
+      [
+        "Find, compare, unlock",
+        "“Where is my save?” on the start screen lists the usual save folders by game or engine. It compares two saves, showing what is only in one and what differs. Easy Save 3 passwords and the Terraria player key are found in the game’s own files; archives such as gzip, zstd, xz, LZ4, Brotli, zip and tar are recognized from their contents, without looking at the file extension. Save codes (SugarCube, Base64, hexadecimal) can be pasted and edited."
+      ],
+      [
+        "Works with the AI app you use",
+        "SavePrism does not call any AI model and has no API key. Ask AI in the lists copies the values together with their limits; you paste it into a chat and ask, then make the changes in SavePrism. As an MCP server, Claude Desktop, Claude Code, Cursor or VS Code edit the save with the same round-trip check and backups, and ask you before saving."
+      ],
+      [
+        "Your way",
+        "Light, dark or the Windows setting; six ready-made app colors, your Windows accent color, a single color or any color you choose; text size from 80 to 140 percent. Your own photo behind a pattern or frosted glass. Rebindable keyboard shortcuts; English, Turkish, Spanish, Russian, Japanese and Simplified Chinese. You can export theme files to share and import someone else’s."
+      ]
+    ],
+    "requirements": [
+      [
+        "Operating system",
+        "Tested by hand on Windows 11. It is expected to work on Windows 10, but has not been tested there. The macOS (Intel and Apple silicon) and Linux builds are new and have not yet been tried on real machines"
+      ],
+      [
+        "WebView2",
+        "Requires Microsoft Edge WebView2; it is already present on Windows 10 and 11, and the installer downloads it if it is missing"
+      ],
+      [
+        "Administrator rights",
+        "Not required; the installer installs only for your Windows user"
+      ],
+      [
+        "Account and network",
+        "No account, no file uploads; save data is never sent anywhere. The only network request is the new-version check against GitHub releases, which can be turned off in Settings"
+      ]
+    ],
+    "install": [
+      "Download the file for your system from the Releases page: **x64-setup.exe** for Windows, **.dmg** for macOS, **.AppImage** or **.deb** for Linux.",
+      "On Windows, SmartScreen may show a warning because the installer is not signed yet: choose **More info**, then **Run anyway**. On macOS, because Apple has not notarized it, on first launch choose **Open Anyway** in **System Settings**, **Privacy & Security**, or run **xattr -cr /Applications/SavePrism.app** once. On Linux, make the AppImage executable with **chmod +x** and open it, or install the .deb.",
+      "Drop a save onto the window or press **Open file**. If you do not know where the save is, **Where is my save?** on the start screen lists the usual folders by game and engine.",
+      "Change the values; every change is shown as “old → new”, and **Ctrl+Z** undoes it. **Save as…** writes a new file and leaves the original as it was; **Overwrite current file** makes a backup first, then replaces the file in one step."
+    ]
+  }
+}

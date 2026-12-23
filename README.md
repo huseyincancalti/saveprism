@@ -7,7 +7,7 @@
 
 **Save editor for PC games. Runs on your PC: no account, no upload.**
 
-[![Windows 10 | 11](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4?logo=windows&logoColor=white)](#download)
+[![Windows 11](https://img.shields.io/badge/Windows-11-0078D4?logo=windows&logoColor=white)](#download)
 [![License: MIT](https://img.shields.io/badge/license-MIT-2EA043)](LICENSE)
 [![MCP server](https://img.shields.io/badge/MCP-server-6E56CF?logo=modelcontextprotocol&logoColor=white)](#ai-and-mcp)
 <br>
@@ -51,7 +51,7 @@ Pick the file for your system from **[Releases](https://github.com/huseyincancal
 
 | System | File |
 |---|---|
-| Windows 10 and 11 | [SavePrism_0.9.1_x64-setup.exe](https://github.com/huseyincancalti/saveprism/releases/download/v0.9.1/SavePrism_0.9.1_x64-setup.exe) |
+| Windows 11 | [SavePrism_0.9.1_x64-setup.exe](https://github.com/huseyincancalti/saveprism/releases/download/v0.9.1/SavePrism_0.9.1_x64-setup.exe) |
 | macOS (Intel and Apple silicon) | [SavePrism_0.9.1_universal.dmg](https://github.com/huseyincancalti/saveprism/releases/download/v0.9.1/SavePrism_0.9.1_universal.dmg) |
 | Linux | [SavePrism_0.9.1_amd64.AppImage](https://github.com/huseyincancalti/saveprism/releases/download/v0.9.1/SavePrism_0.9.1_amd64.AppImage) or [SavePrism_0.9.1_amd64.deb](https://github.com/huseyincancalti/saveprism/releases/download/v0.9.1/SavePrism_0.9.1_amd64.deb) |
 
@@ -82,7 +82,7 @@ please [open an issue](https://github.com/huseyincancalti/saveprism/issues/new/c
 
 | You need | Version |
 |---|---|
-| A 64-bit system | Windows 10 or 11, macOS, or Linux |
+| A 64-bit system | Windows 11, macOS, or Linux |
 | [Node.js](https://nodejs.org) | 22 or newer |
 | [pnpm](https://pnpm.io) | 11 (`corepack enable` picks the version from `package.json`) |
 | [Rust](https://rustup.rs) | 1.99 or newer, stable (the MSVC toolchain on Windows) |

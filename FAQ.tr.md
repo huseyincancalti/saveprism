@@ -7,7 +7,7 @@
 Kurulum dosyaları imzalı değil. Windows'ta "More info → Run anyway" seçeneğini kullan; macOS'ta "System Settings → Privacy & Security" bölümünden "Open Anyway" düğmesine bas.
 
 **Hangi sistemlerde çalışıyor?**
-Windows 10 ve 11, macOS (Intel ve Apple silicon) ve Linux (AppImage ya da `.deb`). Windows 11'de elle test ediliyor; Windows 10'da çalışması beklenir ama denenmedi. macOS ve Linux sürümleri henüz gerçek makinelerde denenmedi.
+Windows 11, macOS (Intel ve Apple silicon) ve Linux (AppImage ya da `.deb`). Windows 11'de elle denendi; Windows 10'da çalışması beklenir ama denenmedi. macOS ve Linux sürümleri henüz gerçek makinelerde denenmedi.
 
 **Kayıt dosyam neden salt okunur açıldı?**
 SavePrism önce kaydı geri yazıp her baytı karşılaştırır. Sonuç farklı çıkarsa dosyayı bir uyarıyla gösterir ve düzenlemeye izin vermez.
